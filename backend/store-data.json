@@ -1,0 +1,78 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 55000,
+      "category": "Electronics",
+      "stock": 8
+    },
+    {
+      "id": 2,
+      "name": "Keyboard",
+      "price": 1500,
+      "category": "Accessories",
+      "stock": 25
+    },
+    {
+      "id": 3,
+      "name": "Monitor",
+      "price": 12000,
+      "category": "Electronics",
+      "stock": 4
+    },
+    {
+      "id": 4,
+      "name": "Notebook",
+      "price": 180,
+      "category": "Stationery",
+      "stock": 60
+    },
+    {
+      "id": 5,
+      "name": "USB-C Hub",
+      "price": 2200,
+      "category": "Accessories",
+      "stock": 3
+    },
+    {
+      "id": 6,
+      "name": "redmi note10",
+      "price": 25000,
+      "category": "mobile",
+      "stock": 30
+    }
+  ],
+  "cart": [
+    {
+      "productId": 6,
+      "quantity": 1
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "productId": 1,
+      "author": "Aarav",
+      "rating": 5,
+      "comment": "Fast performance and great battery life.",
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "author": "Priya",
+      "rating": 4,
+      "comment": "Comfortable keys for daily coding.",
+      "createdAt": "2026-12-05T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "productId": 2,
+      "author": "mythri",
+      "rating": 4,
+      "comment": "good",
+      "createdAt": "2026-12-31T05:52:29.263Z"
+    }
+  ]
+}
